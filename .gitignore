@@ -1,0 +1,14 @@
+//
+//  .gitignore
+//  Inferno
+//
+//  Created by 42 on 12.03.26.
+//
+
+DerivedData/
+build/
+*.xcworkspace
+*.xcuserdata
+*.xccheckout
+*.xcscmblueprint
+.DS_Store
